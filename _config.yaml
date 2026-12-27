@@ -1,0 +1,10 @@
+title: Gagim's Portfolio
+description: Welcome to my portfolio and blog.
+remote_theme: "jekyll/minima"
+
+plugins:
+  - jekyll-feed
+  - jekyll-remote-theme
+
+minima:
+  skin: dark   # 可选皮肤：classic / dark / auto / solarized
